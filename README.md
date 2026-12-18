@@ -151,7 +151,3 @@ The application provides an interactive machine learning environment where users
 - Deploy the application as a cloud-based web service.
 - Add interactive comparisons between different machine learning models.
 
-
----
-
-**Developed with Python, Machine Learning and Streamlit.**
