@@ -1,0 +1,6 @@
+{
+  "name": "HousePrice AI",
+  "description": "Intelligent house price prediction system with real linear regression, CSV data cleaning, exploratory data analysis, feature engineering, evaluation metrics, model persistence, and downloadable Python Streamlit project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

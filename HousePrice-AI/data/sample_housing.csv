@@ -1,0 +1,357 @@
+living_area_sqft,bedrooms,bathrooms,lot_area_sqft,property_age_yrs,floors,garage_capacity,location,property_type,condition,price_inr
+1683,2,2,1973,3,1,1,Kolkata,Apartment,Good,11075000
+1790,3,3,1753,3,1,1,Delhi NCR,Apartment,Excellent,21300000
+1177,2,2,1325,17,1,1,,Apartment,Fair,10000000
+2290,3,3,3826,4,2,2,Hyderabad,Independent House,Excellent,19625000
+,3,3,4970,14,2,1,Delhi NCR,Independent House,Good,29100000
+2652,4,3,3878,17,2,2,Kolkata,Villa,,18250000
+1618,2,1,2303,22,2,1,Pune,Independent House,Needs Renovation,12525000
+671,1,,895,3,3,1,Hyderabad,Independent House,Excellent,6625000
+1842,3,2,3334,3,3,2,Pune,Independent House,Good,18575000
+1078,2,2,1293,7,1,2,Kolkata,Apartment,Good,7675000
+1267,1,1,1403,14,1,1,Mumbai,Apartment,Excellent,21025000
+1801,3,3,,25,1,1,Hyderabad,Apartment,Needs Renovation,12575000
+5250,3,3,8900,7,2,2,Bengaluru,Independent House,Good,94500000
+2636,4,4,2730,,1,2,Chennai,Apartment,Fair,22450000
+920,1,1,1030,9,1,1,Ahmedabad,Apartment,Good,4825000
+966,2,1,1151,5,1,1,Hyderabad,Apartment,Fair,7375000
+1846,3,3,1933,13,1,2,Kolkata,Apartment,Good,10950000
+1983,3,3,2069,15,1,2,Delhi NCR,Apartment,Good,21625000
+2009,3,2,2370,2,1,1,Kolkata,Apartment,Excellent,12625000
+2886,5,5,5556,8,2,,Ahmedabad,Villa,Fair,21225000
+2241,3,2,2595,5,1,2,Mumbai,Apartment,Good,39825000
+1935,3,2,2709,10,3,2,Ahmedabad,Independent House,Fair,12525000
+1270,2,2,1416,5,1,2,Delhi NCR,Apartment,Good,14250000
+2606,3,3,3576,1,3,2,Chennai,Independent House,Good,23700000
+1322,1,1,1316,8,1,1,Pune,Apartment,Good,9825000
+1894,2,1,3916,3,2,1,Ahmedabad,Independent House,Good,13025000
+1595,2,2,2610,4,2,1,Chennai,Independent House,Excellent,15275000
+1286,2,2,2489,6,3,1,Hyderabad,Independent House,Excellent,13900000
+2493,3,2,5231,2,3,2,Hyderabad,Independent House,Excellent,23600000
+2076,3,2,3189,3,2,2,Ahmedabad,Independent House,Excellent,14450000
+1905,3,3,1930,3,1,2,Ahmedabad,Apartment,Excellent,12300000
+2017,3,2,4245,3,2,2,Kolkata,Independent House,Excellent,15650000
+2343,4,3,2373,14,1,2,Bengaluru,Apartment,Good,22375000
+,3,3,1560,3,1,2,Hyderabad,Apartment,Excellent,14225000
+2665,4,4,,3,2,3,Mumbai,Villa,Excellent,48575000
+1845,3,2,2037,0,1,2,Hyderabad,Apartment,Excellent,16050000
+635,1,1,748,21,1,1,Pune,Apartment,Fair,2775000
+2062,3,2,2405,15,1,2,Kolkata,Apartment,Good,12950000
+2233,3,2,4488,5,2,2,Mumbai,Independent House,,40350000
+808,2,2,800,8,1,1,Delhi NCR,Apartment,Fair,9025000
+2163,3,2,4724,2,2,2,Kolkata,Independent House,Good,17775000
+2182,3,2,2332,15,1,2,Mumbai,Apartment,Good,33400000
+662,1,1,641,8,1,1,Hyderabad,Apartment,Good,4200000
+875,1,1,915,0,1,1,Pune,Apartment,Good,7950000
+1867,3,,1971,,1,1,Kolkata,Apartment,Good,12575000
+774,1,1,858,-3,1,1,Bengaluru,Apartment,Excellent,9700000
+1846,2,2,3998,5,3,1,Delhi NCR,Independent House,Excellent,23675000
+1536,3,2,1509,2,1,1,Kolkata,Apartment,Excellent,10750000
+1471,2,1,1439,2,1,1,Bengaluru,Apartment,Good,14425000
+1421,2,2,1962,10,3,2,Mumbai,Independent House,Excellent,26050000
+2775,4,4,4760,3,3,2,Bengaluru,Villa,Excellent,32050000
+1054,2,1,1157,4,1,1,Mumbai,Apartment,Excellent,18925000
+1744,3,2,2286,11,2,2,Mumbai,Independent House,Good,30900000
+975,1,1,1159,1,1,1,Hyderabad,Apartment,Excellent,8875000
+2862,4,4,3753,1,3,2,Hyderabad,Villa,Good,26175000
+2547,4,3,2521,3,1,2,Ahmedabad,Apartment,Excellent,16425000
+1298,1,1,2609,12,3,0,Ahmedabad,Independent House,Good,7700000
+913,1,1,,16,1,1,Chennai,Apartment,Good,8025000
+3072,4,4,5237,6,3,2,Ahmedabad,Villa,Good,21775000
+2022,3,2,3154,18,2,2,Chennai,Independent House,Fair,16725000
+720,1,1,851,10,1,,Kolkata,Apartment,Good,4100000
+2009,4,4,2062,7,1,2,,Apartment,Good,17850000
+,4,3,5006,4,2,2,Pune,Villa,Excellent,27200000
+1905,2,2,3572,11,2,1,Chennai,Independent House,Good,17950000
+1475,2,2,1471,10,1,1,Mumbai,Apartment,Fair,24475000
+1174,2,1,1192,1,1,2,Kolkata,Apartment,Good,7000000
+1797,2,1,1987,2,1,2,Chennai,Apartment,Good,16300000
+1339,1,1,2035,10,2,1,Hyderabad,Independent House,Good,11025000
+2167,3,2,3839,7,3,2,Chennai,Independent House,Fair,20425000
+1471,2,1,1487,4,1,1,Bengaluru,Apartment,Excellent,14775000
+1503,3,3,1757,1,1,2,Chennai,Apartment,Good,15775000
+1871,3,3,2199,1,1,1,Chennai,Apartment,,17750000
+1724,2,2,1947,14,1,1,Chennai,Apartment,Excellent,16250000
+1485,2,2,1760,2,1,1,Kolkata,Apartment,Excellent,10550000
+1689,2,1,2527,1,3,2,Ahmedabad,Independent House,Excellent,13150000
+1927,3,3,2299,,1,2,Chennai,Apartment,Good,16425000
+1273,2,1,1213,23,1,2,Mumbai,Apartment,Good,21425000
+1341,2,2,1486,4,1,1,Ahmedabad,Apartment,Excellent,9225000
+1068,2,2,1107,3,1,2,Chennai,Apartment,Excellent,10675000
+1245,2,1,1219,4,1,2,Ahmedabad,Apartment,Excellent,8475000
+2636,4,3,,14,2,2,Kolkata,Villa,Fair,18800000
+1936,3,,2031,9,1,1,Mumbai,Apartment,Excellent,33300000
+1851,3,3,3033,2,2,1,Ahmedabad,Independent House,Excellent,14800000
+2964,4,4,5641,3,2,2,Chennai,Villa,Excellent,29575000
+2549,4,4,4826,14,2,2,Chennai,Villa,Good,25175000
+1659,2,1,3118,15,2,1,Ahmedabad,Independent House,Good,9225000
+2359,3,3,4320,19,2,2,Chennai,Independent House,Needs Renovation,20850000
+1935,3,2,3484,2,2,1,Bengaluru,Independent House,Excellent,22750000
+4800,3,3,7400,23,1,2,Hyderabad,Apartment,Good,82000000
+1781,3,3,2451,2,2,2,Mumbai,Independent House,Excellent,35225000
+1987,3,3,3366,7,2,2,Pune,Independent House,Excellent,18800000
+,1,1,994,11,1,1,Kolkata,Apartment,Good,6600000
+2699,4,4,5813,2,3,2,Bengaluru,Villa,Excellent,34125000
+1656,3,2,1762,28,1,2,Pune,Apartment,Good,10350000
+1499,3,2,1785,4,1,1,Mumbai,Apartment,Good,26750000
+2083,3,2,2005,9,1,1,Bengaluru,Apartment,Excellent,19725000
+1864,3,2,3902,11,3,1,Pune,Independent House,Excellent,18425000
+1434,2,2,1603,24,1,1,Ahmedabad,Apartment,Fair,6000000
+2236,4,3,2548,11,1,2,Pune,Apartment,Excellent,19500000
+1498,2,1,1954,6,2,2,Delhi NCR,Independent House,Good,16250000
+1641,2,1,1675,11,1,1,Chennai,Apartment,Good,13175000
+1948,4,3,1853,7,1,,Delhi NCR,Apartment,Good,21700000
+1574,3,3,1586,4,1,2,Pune,Apartment,Excellent,14950000
+1530,3,3,,2,1,2,Chennai,Apartment,Good,13375000
+1555,2,2,1721,15,1,1,Pune,Apartment,,11100000
+1992,3,3,3840,17,3,1,Pune,Independent House,Fair,17725000
+1750,3,3,1939,,1,1,Kolkata,Apartment,Excellent,12500000
+1320,2,2,2872,7,2,1,Bengaluru,Independent House,Good,16625000
+2114,4,3,2417,13,1,3,Bengaluru,Apartment,Excellent,22850000
+1665,2,2,1860,9,1,1,Kolkata,Apartment,Fair,9475000
+2080,2,1,3009,3,3,2,Delhi NCR,Independent House,Excellent,24375000
+1893,3,3,2498,0,2,2,Mumbai,Independent House,Excellent,34825000
+1112,1,1,1163,9,1,1,Kolkata,Apartment,Excellent,7525000
+2904,5,5,3281,3,1,3,Bengaluru,Apartment,Excellent,30425000
+2031,3,3,4151,17,3,2,Bengaluru,Independent House,Fair,22475000
+2294,4,3,2495,4,1,2,Chennai,Apartment,Excellent,20300000
+2108,3,2,2196,1,1,2,Ahmedabad,Apartment,Excellent,13525000
+1097,1,1,1093,5,1,1,Ahmedabad,Apartment,Fair,6550000
+1661,2,,3170,13,3,1,Kolkata,Independent House,Excellent,14075000
+2066,4,4,2205,8,1,3,Ahmedabad,Apartment,Excellent,15375000
+,4,4,2539,8,1,3,,Apartment,Good,19200000
+1669,2,1,1770,10,1,1,Chennai,Apartment,Fair,13825000
+3063,5,5,6166,10,3,2,Mumbai,Villa,Fair,57025000
+1380,2,1,2862,4,2,1,Pune,Independent House,Excellent,13400000
+1186,2,2,1138,0,1,1,Mumbai,Apartment,Excellent,20925000
+2359,3,2,4374,8,3,2,Bengaluru,Independent House,Fair,26150000
+1850,2,2,,2,1,1,Pune,Apartment,Good,15875000
+1798,3,3,3388,3,2,2,Kolkata,Independent House,Good,14400000
+3109,4,4,4048,9,2,2,Hyderabad,Villa,Good,26200000
+2172,3,2,3714,4,2,2,Kolkata,Independent House,Excellent,16125000
+2668,4,3,4685,4,2,2,Chennai,Villa,Excellent,27125000
+1251,2,1,1428,10,1,1,Mumbai,Apartment,Fair,20925000
+2121,3,3,3472,9,2,2,Delhi NCR,Independent House,Excellent,25175000
+2322,4,4,2717,5,1,2,Delhi NCR,Apartment,Fair,25825000
+1282,2,2,1226,1,1,1,Hyderabad,Apartment,Good,9100000
+2686,5,5,2834,11,1,3,Mumbai,Apartment,Fair,47950000
+2073,4,4,1991,6,1,2,Ahmedabad,Apartment,Excellent,13600000
+1653,3,2,1790,,1,2,Pune,Apartment,,12500000
+3325,5,4,5189,7,2,2,Pune,Villa,Good,29175000
+1869,3,2,2171,5,1,1,Bengaluru,Apartment,Good,20050000
+2874,4,4,5200,6,2,2,Bengaluru,Villa,Good,33600000
+1868,3,3,1786,12,1,2,Bengaluru,Apartment,Good,19200000
+1791,3,3,1820,6,1,,Hyderabad,Apartment,Good,14200000
+846,1,1,804,2,1,1,Ahmedabad,Apartment,Good,5200000
+1001,1,1,1049,13,1,0,Pune,Apartment,Good,7600000
+1910,3,3,2627,5,3,1,Hyderabad,Independent House,Good,17575000
+2081,3,2,4204,8,2,1,Hyderabad,Independent House,Good,17350000
+1810,3,3,2102,10,1,1,Hyderabad,Apartment,Good,15275000
+1493,2,2,2009,4,3,1,Hyderabad,Independent House,Excellent,13925000
+,4,4,,7,3,2,Ahmedabad,Villa,Good,21500000
+1256,2,1,1270,5,1,1,Ahmedabad,Apartment,Good,8075000
+1733,3,3,1665,6,1,1,Hyderabad,Apartment,Excellent,15275000
+2230,3,2,4086,16,2,2,Delhi NCR,Independent House,Fair,26225000
+1898,2,2,3300,6,2,1,Delhi NCR,Independent House,Excellent,23000000
+2225,3,3,2119,3,1,2,Kolkata,Apartment,Good,15200000
+2358,4,,2708,5,1,2,Chennai,Apartment,Good,20875000
+1224,2,1,1232,0,1,1,Delhi NCR,Apartment,Excellent,14725000
+1632,3,3,1865,14,1,1,Kolkata,Apartment,Good,10050000
+3329,5,5,6037,2,2,2,Bengaluru,Villa,Excellent,40475000
+1264,1,1,1355,12,1,0,Hyderabad,Apartment,Good,7700000
+3348,4,4,6339,3,2,2,Hyderabad,Villa,Excellent,29750000
+1362,2,1,1359,10,1,1,Mumbai,Apartment,Excellent,22700000
+1452,2,1,1422,7,1,1,Mumbai,Apartment,Excellent,25600000
+1975,3,2,1918,16,1,2,Kolkata,Apartment,Fair,10625000
+1772,2,2,3716,15,2,1,Pune,Independent House,Excellent,16425000
+2852,5,5,3848,6,2,3,Delhi NCR,Villa,Fair,34000000
+1971,3,3,2090,13,1,2,Bengaluru,Apartment,Excellent,18975000
+2122,4,4,2226,6,1,2,Kolkata,Apartment,Fair,13675000
+1563,2,2,2341,,2,1,Kolkata,Independent House,Good,10150000
+1725,3,3,1962,5,1,2,Ahmedabad,Apartment,Good,11300000
+1916,3,2,2710,0,2,2,Bengaluru,Independent House,,22250000
+1316,2,1,1559,4,1,1,Hyderabad,Apartment,Good,10450000
+1866,3,3,,6,1,1,Delhi NCR,Apartment,Good,19850000
+2377,3,3,3638,3,3,2,Ahmedabad,Independent House,Excellent,18250000
+1368,2,1,1475,16,1,1,Pune,Apartment,Needs Renovation,8550000
+5600,4,4,9200,16,1,2,Hyderabad,Apartment,Fair,108000000
+2834,4,4,4881,7,2,2,Ahmedabad,Villa,Good,20550000
+2442,4,3,2925,9,1,2,Delhi NCR,Apartment,Excellent,28375000
+,5,5,2491,1,1,3,Bengaluru,Apartment,Good,26725000
+1897,3,2,2184,2,1,2,,Apartment,Good,34600000
+1446,3,3,1526,12,1,2,Hyderabad,Apartment,Good,11725000
+1581,1,1,2943,19,2,1,Chennai,Independent House,Good,13375000
+1141,2,1,2181,4,2,2,Kolkata,Independent House,Excellent,10000000
+1728,2,2,2937,2,2,,Kolkata,Independent House,Excellent,14150000
+2986,4,3,4187,6,2,3,Ahmedabad,Villa,Fair,20500000
+3039,4,4,4862,4,3,2,Kolkata,Villa,Good,23100000
+1371,1,1,2106,9,2,1,Ahmedabad,Independent House,Good,9300000
+1831,2,2,2689,2,3,1,Hyderabad,Independent House,Excellent,16175000
+1782,4,4,1869,10,1,3,Bengaluru,Apartment,Good,18975000
+2339,3,3,2765,9,1,1,Mumbai,Apartment,Good,37025000
+1687,3,3,1817,18,1,1,Chennai,Apartment,Needs Renovation,11925000
+1145,1,1,2049,9,2,0,Chennai,Independent House,Fair,8700000
+2410,4,,2549,0,1,-1,Bengaluru,Apartment,Good,24625000
+1255,2,2,1351,21,1,1,Ahmedabad,Apartment,Fair,6725000
+1667,3,2,1735,1,1,2,Delhi NCR,Apartment,Excellent,20075000
+2162,3,3,,11,2,2,Chennai,Independent House,Good,20050000
+1468,2,1,2246,1,2,2,Pune,Independent House,Excellent,15850000
+2065,3,2,2256,3,1,2,Delhi NCR,Apartment,Excellent,24275000
+1429,2,2,2930,13,2,1,Chennai,Independent House,Good,14200000
+1972,3,3,4208,,2,2,Mumbai,Independent House,Excellent,40575000
+930,2,1,1099,0,1,1,Ahmedabad,Apartment,Excellent,8200000
+1360,2,1,1342,14,1,1,Kolkata,Apartment,Fair,7200000
+2567,4,4,2578,4,1,2,Chennai,Apartment,Excellent,23000000
+1932,2,2,3099,3,3,1,Pune,Independent House,,18350000
+1505,2,1,1569,8,1,1,Ahmedabad,Apartment,Good,8325000
+1410,3,2,1555,9,1,1,Ahmedabad,Apartment,Fair,8600000
+1218,2,2,1235,2,1,2,Bengaluru,Apartment,Good,12025000
+,2,2,2226,1,1,1,Kolkata,Apartment,Excellent,12550000
+2326,3,3,3138,1,3,1,Mumbai,Independent House,Good,40400000
+1596,2,2,2376,1,3,1,Chennai,Independent House,Good,15300000
+1741,3,3,1823,8,1,2,Delhi NCR,Apartment,Fair,19625000
+1047,2,1,1126,16,1,1,Kolkata,Apartment,Fair,5950000
+2314,3,2,4026,15,3,2,Kolkata,Independent House,Good,15350000
+2531,3,3,3364,8,3,2,Hyderabad,Independent House,Fair,20475000
+1384,3,2,1392,2,1,1,Delhi NCR,Apartment,Excellent,16975000
+2832,4,4,5710,4,3,2,Ahmedabad,Villa,Good,20300000
+2169,4,4,2416,8,1,3,Ahmedabad,Apartment,Good,14650000
+2063,3,2,4306,6,2,1,Ahmedabad,Independent House,Good,15925000
+2590,5,4,,3,1,3,Bengaluru,Apartment,Excellent,27925000
+2495,3,3,3340,4,2,2,Bengaluru,Independent House,Excellent,26825000
+1677,2,2,1939,5,1,1,Bengaluru,Apartment,Excellent,18150000
+2169,3,2,2268,0,1,2,Delhi NCR,Apartment,Excellent,23700000
+1777,3,3,1697,5,1,2,Hyderabad,Apartment,Good,14450000
+688,1,1,977,6,3,0,Chennai,Independent House,Good,6975000
+1365,2,2,1540,5,1,,Mumbai,Apartment,Good,22725000
+1287,2,2,1480,10,1,1,Kolkata,Apartment,Good,8300000
+1641,2,2,2292,9,3,1,Mumbai,Independent House,Good,29500000
+1261,3,3,1348,17,1,1,Bengaluru,Apartment,Needs Renovation,9600000
+1459,3,3,1471,14,1,1,Pune,Apartment,Fair,12000000
+2168,3,,3176,6,2,1,Hyderabad,Independent House,Good,17700000
+979,1,1,1472,,3,0,Hyderabad,Independent House,Good,7850000
+2563,5,5,2890,11,1,2,Pune,Apartment,Good,21600000
+922,1,1,1082,1,1,0,Mumbai,Apartment,Excellent,16725000
+1746,3,2,1888,6,1,1,Bengaluru,Apartment,Good,18000000
+1647,2,1,1938,8,1,1,Pune,Apartment,Good,13400000
+1741,2,2,2830,15,2,1,Chennai,Independent House,Fair,14450000
+,1,1,1075,0,1,1,Pune,Apartment,,9325000
+795,1,1,908,14,1,0,Hyderabad,Apartment,Good,4750000
+1990,3,3,4067,8,3,2,,Independent House,Good,40000000
+2784,5,4,2925,4,1,2,Pune,Apartment,Excellent,23350000
+1560,2,1,1838,7,1,2,Kolkata,Apartment,Good,9850000
+2018,3,3,,19,1,2,Bengaluru,Apartment,Fair,17475000
+1646,3,2,1872,2,1,2,Pune,Apartment,Excellent,13625000
+2193,3,2,2133,9,1,1,Ahmedabad,Apartment,Good,12400000
+1577,3,3,1698,9,1,2,Ahmedabad,Apartment,Good,10525000
+1690,2,2,2981,1,2,1,Mumbai,Independent House,Good,31150000
+2403,3,3,2477,9,1,1,Mumbai,Apartment,Good,40250000
+1163,3,3,1194,11,1,2,Delhi NCR,Apartment,Fair,13550000
+1006,2,2,985,6,1,1,Pune,Apartment,Good,7525000
+1439,1,1,2800,18,3,1,Pune,Independent House,Needs Renovation,10750000
+1001,1,1,1391,13,2,1,Pune,Independent House,Good,9525000
+1701,2,1,3377,12,2,1,Mumbai,Independent House,Good,30350000
+2285,3,3,3002,2,3,1,Chennai,Independent House,Good,20600000
+1244,2,2,1401,8,1,2,Chennai,Apartment,Good,10575000
+2109,4,4,2262,1,1,3,Mumbai,Apartment,Good,38675000
+1604,2,1,2867,7,3,1,Delhi NCR,Independent House,Good,18500000
+1876,3,3,2066,4,1,1,Ahmedabad,Apartment,Good,11650000
+1599,3,3,1913,4,1,2,Delhi NCR,Apartment,Excellent,19900000
+616,1,1,675,9,1,1,Bengaluru,Apartment,Excellent,7600000
+1631,3,2,1554,12,1,1,Mumbai,Apartment,Good,26225000
+4600,2,2,6800,7,3,1,Hyderabad,Independent House,Good,76500000
+1723,2,1,2514,,3,1,Hyderabad,Independent House,Fair,12400000
+1954,3,2,2073,7,1,2,Kolkata,Apartment,Good,12250000
+1437,2,2,3062,7,2,1,Mumbai,Independent House,Fair,27875000
+2319,4,4,,8,1,2,Pune,Apartment,Good,19325000
+,3,3,2556,1,3,,Delhi NCR,Independent House,Excellent,24025000
+1160,1,,1219,10,1,0,Hyderabad,Apartment,Fair,7150000
+1887,3,2,1833,3,1,2,Kolkata,Apartment,Excellent,14450000
+2470,5,5,2808,4,1,2,Bengaluru,Apartment,Excellent,27175000
+1910,3,3,4162,8,2,2,Hyderabad,Independent House,,20000000
+1621,3,3,1619,5,1,1,Chennai,Apartment,Good,13800000
+2347,3,3,3715,10,2,1,Pune,Independent House,Good,20150000
+1976,4,4,2013,7,1,2,Delhi NCR,Apartment,Good,21800000
+1511,2,2,2953,2,2,1,Kolkata,Independent House,Excellent,11550000
+2185,3,2,2470,14,1,1,Pune,Apartment,Excellent,17525000
+939,1,1,1120,3,1,0,Mumbai,Apartment,Excellent,15875000
+2872,4,3,6047,13,2,2,Pune,Villa,Good,26825000
+880,2,2,1054,10,1,1,Ahmedabad,Apartment,Good,4975000
+913,2,2,1035,12,1,1,Delhi NCR,Apartment,Fair,8000000
+1956,3,2,2333,16,1,2,Mumbai,Apartment,Good,32350000
+2361,4,4,2336,12,1,2,Pune,Apartment,Good,18900000
+1860,3,3,1850,3,1,1,Hyderabad,Apartment,Good,14325000
+2152,4,3,2104,3,1,2,Delhi NCR,Apartment,Good,24850000
+1369,2,2,1327,15,1,1,Chennai,Apartment,Fair,8775000
+1838,3,2,1812,13,1,1,Delhi NCR,Apartment,Good,18375000
+1868,3,3,2991,10,2,2,Hyderabad,Independent House,Good,17050000
+1825,3,3,2011,14,1,1,Delhi NCR,Apartment,Fair,19100000
+1756,2,1,,3,2,2,Kolkata,Independent House,Good,14000000
+1203,1,1,2345,3,3,1,Chennai,Independent House,Excellent,12425000
+1904,2,2,3083,14,2,2,Bengaluru,Independent House,Good,20000000
+908,2,2,1077,13,1,1,Pune,Apartment,Good,7825000
+2679,4,4,4635,5,2,3,Kolkata,Villa,Good,21675000
+1556,2,2,1620,,1,1,Hyderabad,Apartment,Excellent,11775000
+1426,1,1,2808,1,2,1,Bengaluru,Independent House,Excellent,18350000
+,4,4,4659,12,3,2,Ahmedabad,Villa,Good,20475000
+1428,2,1,1524,11,1,1,Kolkata,Apartment,Fair,7875000
+1712,3,3,1691,12,1,1,Hyderabad,Apartment,Good,12650000
+1628,2,2,2455,4,2,1,,Independent House,Good,13875000
+1838,2,2,1854,3,1,1,Hyderabad,Apartment,Excellent,14275000
+1767,3,3,3334,0,2,2,Bengaluru,Independent House,Excellent,21300000
+1481,2,2,2956,10,3,1,Mumbai,Independent House,Fair,25875000
+1822,3,3,1988,1,1,1,Kolkata,Apartment,Excellent,13025000
+1641,2,2,2739,13,2,1,Bengaluru,Independent House,,16975000
+1457,3,,1699,3,1,1,Chennai,Apartment,Good,13350000
+1982,3,3,3413,6,2,1,Ahmedabad,Independent House,Good,13075000
+1691,3,3,1994,7,1,2,Kolkata,Apartment,Excellent,12900000
+1475,3,2,1507,2,1,,Chennai,Apartment,Good,12575000
+3257,5,4,5710,9,2,3,Pune,Villa,Excellent,32350000
+2580,3,3,3574,2,3,1,Ahmedabad,Independent House,Good,17200000
+1109,2,2,1206,3,1,1,Delhi NCR,Apartment,Excellent,13600000
+2750,3,3,,1,3,1,Mumbai,Independent House,Excellent,51800000
+2913,4,4,4101,4,2,2,Delhi NCR,Villa,Excellent,35475000
+1126,2,2,1096,3,1,1,Mumbai,Apartment,Excellent,20850000
+787,1,1,1034,0,3,0,Kolkata,Independent House,Excellent,8250000
+1631,3,2,3065,5,2,2,Bengaluru,Independent House,Good,19550000
+2149,3,2,3354,9,3,2,Ahmedabad,Independent House,Good,14925000
+2293,4,3,2185,4,1,2,Bengaluru,Apartment,Excellent,24850000
+2873,4,3,5269,4,2,2,Ahmedabad,Villa,Excellent,21500000
+1560,2,2,2588,11,2,1,Hyderabad,Independent House,Excellent,13200000
+1662,4,4,1868,11,1,2,Mumbai,Apartment,Good,28775000
+2714,4,4,3883,2,2,2,Mumbai,Villa,Good,50450000
+971,2,2,1069,4,1,1,Chennai,Apartment,Good,8025000
+1377,2,1,1527,4,1,1,Mumbai,Apartment,Good,23925000
+,4,4,4568,,2,2,Mumbai,Villa,Good,52275000
+1606,3,2,1589,8,1,2,Delhi NCR,Apartment,Fair,16425000
+1884,2,2,3937,13,3,1,Hyderabad,Independent House,Good,15900000
+2436,4,3,2570,27,1,2,Delhi NCR,Apartment,Good,23950000
+2746,4,4,4550,19,3,2,Delhi NCR,Villa,Fair,35250000
+2016,4,4,2134,3,1,2,Delhi NCR,Apartment,Good,23075000
+1442,2,2,2053,4,2,1,Mumbai,Independent House,Good,25225000
+948,2,2,1062,12,1,1,Kolkata,Apartment,Good,5850000
+1453,2,1,1736,13,1,1,Kolkata,Apartment,Fair,8650000
+2306,4,3,2379,13,1,2,Ahmedabad,Apartment,Fair,13350000
+1641,2,2,,2,1,1,Chennai,Apartment,Excellent,14125000
+2873,4,4,3900,2,3,2,Ahmedabad,Villa,Excellent,21525000
+2830,4,4,4414,12,3,2,Delhi NCR,Villa,,34025000
+2679,4,4,5739,13,3,2,Chennai,Villa,Good,27175000
+2330,3,2,2734,8,1,2,Mumbai,Apartment,Good,38875000
+1389,2,1,1906,11,2,1,Mumbai,Independent House,Good,25700000
+1243,1,1,2613,7,3,1,Ahmedabad,Independent House,Fair,7975000
+1097,2,,1232,2,1,1,Pune,Apartment,Excellent,11175000
+1170,1,1,1276,5,1,1,Ahmedabad,Apartment,Fair,5200000
+1067,2,1,1169,1,1,1,Bengaluru,Apartment,Excellent,10950000
+2135,4,4,2205,8,1,2,Kolkata,Apartment,Excellent,15300000
+1712,3,3,1888,1,1,2,Bengaluru,Apartment,Excellent,18950000
+2628,4,4,4641,4,3,2,Hyderabad,Villa,Good,25375000
+1861,3,2,2018,2,1,1,Pune,Apartment,Good,14950000
+1579,2,2,1646,7,1,,Pune,Apartment,Good,14100000
+1775,3,2,2058,4,1,2,Kolkata,Apartment,Good,12375000
+1899,3,3,1937,6,1,2,Chennai,Apartment,Good,15925000
+2290,3,3,3826,4,2,2,Hyderabad,Independent House,Excellent,19625000
+1983,3,3,2069,15,1,2,Delhi NCR,Apartment,Good,21625000
+2862,4,4,3753,1,3,2,Hyderabad,Villa,Good,26175000
+2080,2,1,3009,3,3,2,Delhi NCR,Independent House,Excellent,24375000
+1505,2,1,1569,8,1,1,Ahmedabad,Apartment,Good,8325000
+908,2,2,1077,13,1,1,Pune,Apartment,Good,7825000
